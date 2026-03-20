@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hi 👋, I'm Thameshwar Sahu
 
-<!--
-**Thameshwarsahu/Thameshwarsahu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Laravel Developer | PHP & MySQL
+📍 Raipur, Chhattisgarh, India
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+* 💼 Laravel & PHP Web Developer with hands-on experience in real-world projects
+* 🚀 Strong knowledge of **Full-Stack Web Development**
+* 💼 Experience in **MLM (Multi-Level Marketing) System Development**
+* 💬 Skilled in **PHP, Laravel, MySQL, REST API Development**
+* 📫 Reach me at: **[thameshwarsahu1607@gmail.com](mailto:thameshwarsahu1607@gmail.com)**
+
+---
+
+## 🛠️ Skills
+
+* 💻 PHP, Laravel, MySQL
+* 🌐 HTML, CSS, JavaScript
+* ⚡ AJAX, Bootstrap
+* 🔗 REST API / Laravel API
+* ⚛️ React (Basic)
+
+---
+
+## 🚀 Projects
+
+### 🏥 Hospital Management System
+
+* Built using Laravel & MySQL
+* Patient, doctor & appointment management system
+* Complete CRUD operations with authentication
+* Designed a scalable and structured backend
+
+---
+
+### 💰 MLM (Multi-Level Marketing) System
+
+* Developed using Laravel & MySQL
+* Referral-based user registration system
+* Binary/level income logic implementation
+* Wallet & transaction management system
+* Admin dashboard for user & income tracking
+* Role-based authentication with secure access
+
+---
