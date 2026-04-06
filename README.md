@@ -34,6 +34,10 @@
 * Complete CRUD operations with authentication
 * Designed a scalable and structured backend
 
+### Tic Tac Toe Game (Live)
+* https://thameshwarsahu.github.io/tic-tac-toe-game/
+* Features: AI, Score system, History tracking, Responsive UI
+  
 ---
 
 ### 💰 MLM (Multi-Level Marketing) System
